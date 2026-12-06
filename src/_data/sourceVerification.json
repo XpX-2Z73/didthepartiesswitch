@@ -1,5 +1,5 @@
 {
-  "lastVerified": "2026-11-29T04:06:36.878Z",
+  "lastVerified": "2026-12-06T04:26:55.535Z",
   "status": "partial",
   "sources": [
     {
@@ -9,7 +9,7 @@
       "archiveUrl": "https://web.archive.org/web/20230601/https://avalon.law.yale.edu/19th_century/csa_missec.asp",
       "searchText": "Our position is thoroughly identified with the institution of slavery",
       "verified": true,
-      "lastChecked": "2026-11-29T04:05:40.830Z",
+      "lastChecked": "2026-12-06T04:26:18.851Z",
       "warning": null
     },
     {
@@ -19,7 +19,7 @@
       "archiveUrl": "https://web.archive.org/web/20230601/https://teachingamericanhistory.org/document/the-corner-stone-speech/",
       "searchText": "the negro is not equal to the white man",
       "verified": null,
-      "lastChecked": "2026-11-29T04:05:46.067Z",
+      "lastChecked": "2026-12-06T04:26:25.738Z",
       "warning": "Temporary issue: Live site returned an error. Will retry on next verification."
     },
     {
@@ -29,7 +29,7 @@
       "archiveUrl": "https://web.archive.org/web/20240526/https://www.presidency.ucsb.edu/documents/platform-the-states-rights-democratic-party",
       "searchText": "We stand for the segregation of the races",
       "verified": true,
-      "lastChecked": "2026-11-29T04:06:01.657Z",
+      "lastChecked": "2026-12-06T04:26:30.001Z",
       "warning": null
     },
     {
@@ -38,9 +38,9 @@
       "liveUrl": "https://www.thenation.com/article/archive/exclusive-lee-atwaters-infamous-1981-interview-southern-strategy/",
       "archiveUrl": "https://web.archive.org/web/20230601/https://www.thenation.com/article/archive/exclusive-lee-atwaters-infamous-1981-interview-southern-strategy/",
       "searchText": "you say stuff like, uh, forced busing",
-      "verified": true,
-      "lastChecked": "2026-11-29T04:06:06.531Z",
-      "warning": null
+      "verified": null,
+      "lastChecked": "2026-12-06T04:26:36.065Z",
+      "warning": "Temporary issue: Live site returned an error. Will retry on next verification."
     },
     {
       "id": "mehlman-apology",
@@ -49,7 +49,7 @@
       "archiveUrl": "https://web.archive.org/web/20230601/https://www.npr.org/2005/08/22/4810209/republicans-seek-to-increase-african-american-support",
       "searchText": "I come here as Republican chairman to tell you we were wrong",
       "verified": true,
-      "lastChecked": "2026-11-29T04:06:19.798Z",
+      "lastChecked": "2026-12-06T04:26:40.061Z",
       "warning": null
     },
     {
@@ -59,7 +59,7 @@
       "archiveUrl": "https://web.archive.org/web/20230601/https://avalon.law.yale.edu/19th_century/csa_csa.asp",
       "searchText": "right of property in negro slaves",
       "verified": true,
-      "lastChecked": "2026-11-29T04:06:25.448Z",
+      "lastChecked": "2026-12-06T04:26:44.497Z",
       "warning": null
     },
     {
@@ -69,7 +69,7 @@
       "archiveUrl": "https://web.archive.org/web/20230601/https://www.presidency.ucsb.edu/documents/republican-party-platform-1860",
       "searchText": "normal condition of all the territory of the United States is that of freedom",
       "verified": true,
-      "lastChecked": "2026-11-29T04:06:29.099Z",
+      "lastChecked": "2026-12-06T04:26:47.952Z",
       "warning": null
     },
     {
@@ -79,7 +79,7 @@
       "archiveUrl": "https://web.archive.org/web/20230601/https://www.law.cornell.edu/supremecourt/text/74/700",
       "searchText": "indestructible Union, composed of indestructible States",
       "verified": true,
-      "lastChecked": "2026-11-29T04:06:33.343Z",
+      "lastChecked": "2026-12-06T04:26:51.711Z",
       "warning": null
     }
   ],
